@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포물선 운동 시뮬레이션</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="back-btn">← 메인 허브로</a>
+            <h1>포물선 운동 시뮬레이션</h1>
+        </div>
+    </header>
+
+    <main class="sim-container">
+        <section class="controls">
+            <h2>발사 조건 설정</h2>
+            <div class="control-group">
+                <label for="velocity">초기 속도 (v₀): <span id="v-val">50</span> m/s</label>
+                <input type="range" id="velocity" min="10" max="100" step="1" value="50">
+            </div>
+            <div class="control-group">
+                <label for="angle">발사 각도 (θ): <span id="a-val">45</span>°</label>
+                <input type="range" id="angle" min="0" max="90" step="1" value="45">
+            </div>
+            <div class="btn-group">
+                <button id="start-btn">발사</button>
+                <button id="reset-btn">초기화</button>
+            </div>
+
+            <div class="data-display">
+                <h3>실시간 측정 데이터</h3>
+                <p>시간 (t): <span id="data-time">0.00</span> s</p>
+                <p>수평 거리 (x): <span id="data-x">0.0</span> m</p>
+                <p>수직 높이 (y): <span id="data-y">0.0</span> m</p>
+            </div>
+        </section>
+
+        <section class="canvas-area">
+            <canvas id="simCanvas" width="600" height="450"></canvas>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

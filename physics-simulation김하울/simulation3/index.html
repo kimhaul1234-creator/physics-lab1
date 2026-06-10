@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><title>단진동 운동 시뮬레이션</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="header-container"><a href="../index.html" class="back-btn">← 메인 허브로</a><h1>단진동 운동 시뮬레이션</h1></div></header>
+<main class="sim-container"><section class="controls"><h2>실험 조건 설정</h2>
+<div class="control-group"><label for="length">진자 길이 (L): <span id="l-val">150</span> px</label><input type="range" id="length" min="50" max="250" value="150"></div>
+<div class="btn-group"><button id="start-btn">시작</button><button id="reset-btn">초기화</button></div>
+<div class="data-display"><h3>실시간 데이터</h3><p>시간: <span id="d-time">0.00</span> s</p><p>각도: <span id="d-angle">0.0</span>°</p></div></section>
+<section class="canvas-area"><canvas id="canvas" width="500" height="400"></canvas></section></main>
+<script src="script.js"></script></body></html>

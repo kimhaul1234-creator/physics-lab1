@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><title>빛의 굴절과 전반사</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="header-container"><a href="../index.html" class="back-btn">← 메인 허브로</a><h1>빛의 굴절과 전반사</h1></div></header>
+<main class="sim-container"><section class="controls"><h2>매질 환경 제어</h2>
+<div class="control-group"><label for="angle">입사각 (θ₁): <span id="a-val">30</span>°</label><input type="range" id="angle" min="10" max="80" value="30"></div>
+<div class="control-group"><label for="n2">하부 매질 굴절률 (n₂): <span id="n2-val">1.5</span></label><input type="range" id="n2" min="10" max="20" value="15"></div>
+<div class="data-display"><h3>굴절 분석 데이터</h3><p>굴절각 (θ₂): <span id="d-ref-angle">19.5</span>°</p><p id="total-reflection" style="color:red; font-weight:bold;"></p></div></section>
+<section class="canvas-area"><canvas id="canvas" width="500" height="400"></canvas></section></main>
+<script src="script.js"></script></body></html>

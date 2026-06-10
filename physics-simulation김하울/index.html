@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Physics Simulation Lab</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0; padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: white; text-align: center;
+            padding: 2.5rem 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { margin: 0.5rem 0 0 0; opacity: 0.9; }
+        main { max-width: 1200px; margin: 3rem auto; padding: 0 1.5rem; }
+        .simulation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px; overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex; flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .thumbnail-preview {
+            height: 130px;
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            display: flex; justify-content: center; align-items: center;
+            font-size: 3.5rem; user-select: none;
+        }
+        .card-content { padding: 1.5rem; flex-grow: 1; display: flex; flex-direction: column; }
+        .card-content h3 { margin: 0 0 0.5rem 0; color: var(--primary-color); font-size: 1.15rem; }
+        .card-content p { margin: 0 0 1.5rem 0; font-size: 0.88rem; color: #666; flex-grow: 1; }
+        .btn {
+            display: inline-block; text-align: center;
+            background-color: var(--accent-color); color: white;
+            text-decoration: none; padding: 0.7rem;
+            border-radius: 6px; font-weight: bold; transition: background 0.2s;
+        }
+        .btn:hover { background-color: #2980b9; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Physics Simulation Lab</h1>
+        <p>교과서 속 핵심 물리 법칙들을 디지털 가상 실험실에서 직접 검증해 보세요.</p>
+    </header>
+    <main>
+        <div class="simulation-grid">
+            <div class="card">
+                <div class="thumbnail-preview">🍏</div>
+                <div class="card-content">
+                    <h3>1. 자유 낙하 운동</h3>
+                    <p>중력 가속도 하에서 낙하하는 물체의 속도 변화와 거리를 측정합니다.</p>
+                    <a href="simulation1/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">⚽</div>
+                <div class="card-content">
+                    <h3>2. 포물선 운동</h3>
+                    <p>발사 각도와 초기 속도에 따른 2차원 포물선 궤적을 분석합니다.</p>
+                    <a href="simulation2/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">⏱️</div>
+                <div class="card-content">
+                    <h3>3. 단진동 운동</h3>
+                    <p>실의 길이와 중력에 따른 진자의 등시성 원리를 확인합니다.</p>
+                    <a href="simulation3/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">💥</div>
+                <div class="card-content">
+                    <h3>4. 운동량 보존 법칙</h3>
+                    <p>두 물체의 충돌 전후 질량과 속도에 따른 운동량 보존을 관찰합니다.</p>
+                    <a href="simulation4/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">🎈</div>
+                <div class="card-content">
+                    <h3>5. 기체 분자 운동론</h3>
+                    <p>온도와 부피 변화에 따른 기체 분자들의 벽면 충돌 압력을 시각화합니다.</p>
+                    <a href="simulation5/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">🌊</div>
+                <div class="card-content">
+                    <h3>6. 파동의 중첩과 간섭</h3>
+                    <p>두 파동이 만나 위상에 따라 보강 및 상쇄 간섭을 일으키는 현상입니다.</p>
+                    <a href="simulation6/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">🚑</div>
+                <div class="card-content">
+                    <h3>7. 도플러 효과</h3>
+                    <p>파원의 이동 속도에 따라 관측 주파수가 변화하는 물리 가시화 실험입니다.</p>
+                    <a href="simulation7/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">💎</div>
+                <div class="card-content">
+                    <h3>8. 빛의 굴절과 전반사</h3>
+                    <p>매질의 굴절률에 따른 스넬의 법칙 및 임계각 전반사를 제어합니다.</p>
+                    <a href="simulation8/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">🧲</div>
+                <div class="card-content">
+                    <h3>9. 전자기 유도 법칙</h3>
+                    <p>자석이 코일을 통과할 때 발생하는 유도 기전력과 유도 전류를 유도합니다.</p>
+                    <a href="simulation9/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="thumbnail-preview">💡</div>
+                <div class="card-content">
+                    <h3>10. 광전 효과 실험</h3>
+                    <p>빛의 한계 진동수 이상에서 금속판으로부터 전자가 방출되는 현상입니다.</p>
+                    <a href="simulation10/index.html" class="btn">실험실 입장</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

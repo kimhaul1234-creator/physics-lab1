@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><title>기체 분자 운동론</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="header-container"><a href="../index.html" class="back-btn">← 메인 허브로</a><h1>기체 분자 운동론</h1></div></header>
+<main class="sim-container"><section class="controls"><h2>용기 상태 설정</h2>
+<div class="control-group"><label for="temp">기체 온도 (T): <span id="t-val">300</span> K</label><input type="range" id="temp" min="100" max="600" value="300"></div>
+<div class="btn-group"><button id="start-btn">운동 시작</button><button id="reset-btn">초기화</button></div>
+<div class="data-display"><h3>측정 데이터</h3><p>용기 벽면 압력 계수: <span id="d-press">0.0</span> atm</p></div></section>
+<section class="canvas-area"><canvas id="canvas" width="400" height="350"></canvas></section></main>
+<script src="script.js"></script></body></html>

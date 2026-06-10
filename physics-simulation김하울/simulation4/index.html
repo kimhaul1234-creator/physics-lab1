@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><title>운동량 보존 법칙</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="header-container"><a href="../index.html" class="back-btn">← 메인 허브로</a><h1>운동량 보존 법칙</h1></div></header>
+<main class="sim-container"><section class="controls"><h2>실험 조건 설정</h2>
+<div class="control-group"><label for="m1">수레 A 질량: <span id="m1-val">2</span> kg</label><input type="range" id="m1" min="1" max="5" value="2"></div>
+<div class="control-group"><label for="v1">수레 A 초기 속도: <span id="v1-val">4</span> m/s</label><input type="range" id="v1" min="1" max="8" value="4"></div>
+<div class="btn-group"><button id="start-btn">충돌 발사</button><button id="reset-btn">초기화</button></div>
+<div class="data-display"><h3>실시간 데이터</h3><p>수레 A 속도: <span id="d-v1">4.0</span> m/s</p><p>수레 B 속도: <span id="d-v2">0.0</span> m/s</p></div></section>
+<section class="canvas-area"><canvas id="canvas" width="550" height="350"></canvas></section></main>
+<script src="script.js"></script></body></html>

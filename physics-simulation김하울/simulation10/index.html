@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><title>광전 효과 실험</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="header-container"><a href="../index.html" class="back-btn">← 메인 허브로</a><h1>광전 효과 실험</h1></div></header>
+<main class="sim-container"><section class="controls"><h2>광원 제어 장치</h2>
+<div class="control-group"><label for="freq">빛의 진동수 (f): <span id="f-val">400</span> THz</label><input type="range" id="freq" min="300" max="700" value="400"></div>
+<div class="data-display"><h3>한계 진동수 계측기</h3><p>금속판 한계 진동수: 520 THz</p><p id="result-text" style="font-weight:bold; color:green;">전자가 방출되지 않습니다.</p></div></section>
+<section class="canvas-area"><canvas id="canvas" width="500" height="350"></canvas></section></main>
+<script src="script.js"></script></body></html>

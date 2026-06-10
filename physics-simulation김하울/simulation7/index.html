@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><title>도플러 효과</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="header-container"><a href="../index.html" class="back-btn">← 메인 허브로</a><h1>도플러 효과 시뮬레이션</h1></div></header>
+<main class="sim-container"><section class="controls"><h2>파원 이동 설정</h2>
+<div class="control-group"><label for="speed">파원 이동 속도 (v): <span id="s-val">2</span> px/frame</label><input type="range" id="speed" min="0" max="4" value="2"></div>
+<div class="btn-group"><button id="start-btn">시청 시작</button></div>
+<div class="data-display"><h3>물리 안내</h3><p>진행 방향 앞쪽은 파장이 압축되어 높은 고주파로 관측됩니다.</p></div></section>
+<section class="canvas-area"><canvas id="canvas" width="550" height="350"></canvas></section></main>
+<script src="script.js"></script></body></html>
